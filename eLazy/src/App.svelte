@@ -3,7 +3,16 @@
   import viteLogo from './assets/vite.svg'
   import heroImg from './assets/hero.png'
   import Counter from './lib/Counter.svelte'
+  import "./app.css";
 </script>
+
+
+<style lang="postcss">
+  @reference "tailwindcss";
+  :global(html) {
+    background-color: theme(--color-gray-100);
+  }
+</style>
 
 <section id="center">
   <div class="hero">
@@ -12,7 +21,7 @@
     <img src={viteLogo} class="vite" alt="Vite logo" />
   </div>
   <div>
-    <h1>Get started</h1>
+    <h1 class="text-3xl font-bold underline">Get started</h1>
     <p>Edit <code>src/App.svelte</code> and save to test <code>HMR</code></p>
   </div>
   <Counter />
@@ -20,6 +29,9 @@
 
 <div class="ticks"></div>
 
+<!-- <button class="text-white px-4 sm:px-8 py-2 sm:py-3 bg-sky-700 hover:bg-sky-800">Submit</button>
+<!-- After -->
+<!-- <button class="mt-20 bg-sky-700 px-4 py-2 text-white hover:bg-sky-800 sm:px-8 sm:py-3">Submit</button> --> -->
 <section id="next-steps">
   <div id="docs">
     <svg class="icon" role="presentation" aria-hidden="true">
