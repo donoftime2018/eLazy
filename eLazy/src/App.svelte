@@ -3,7 +3,7 @@
   import viteLogo from './assets/vite.svg'
   import heroImg from './assets/hero.png'
   import Counter from './lib/Counter.svelte'
-  import "./app.css";
+  // import "./app.css";
 </script>
 
 
@@ -21,7 +21,10 @@
     <img src={viteLogo} class="vite" alt="Vite logo" />
   </div>
   <div>
-    <h1 class="text-3xl font-bold underline">Get started</h1>
+    <h1 class="text-3xl font-bold underline mb-4 mt-4">Get started</h1>
+    <h1 class="text-red-500 text-3xl">
+      Tailwind test
+    </h1>
     <p>Edit <code>src/App.svelte</code> and save to test <code>HMR</code></p>
   </div>
   <Counter />
